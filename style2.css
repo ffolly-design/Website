@@ -8,28 +8,43 @@
   position: relative;
   overflow: hidden;
 }
+.frame-5 {
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  left: 70px;
+  top: 21px;
+}
 .bmgt-407 {
   color: #512708;
   text-align: left;
   font-family: "Lemon-Regular", sans-serif;
   font-size: 64px;
   font-weight: 400;
-  position: absolute;
-  left: 80px;
-  top: 31px;
-  width: 371px;
-  height: 80px;
+  position: relative;
   -webkit-text-stroke: 1px #000000;
+}
+.frame-4 {
+  display: flex;
+  flex-direction: row;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  position: absolute;
+  left: 899px;
+  top: 53px;
 }
 .menu {
   color: #512708;
   text-align: left;
-  font-family: "Lemon-Regular", sans-serif;
+  font-family: "Montserrat-Regular", sans-serif;
   font-size: 32px;
   font-weight: 400;
-  position: absolute;
-  left: 856px;
-  top: 56px;
+  position: relative;
   width: 179px;
   height: 58px;
   -webkit-text-stroke: 1px #000000;
@@ -37,12 +52,10 @@
 .about2 {
   color: #512708;
   text-align: left;
-  font-family: "Lemon-Regular", sans-serif;
+  font-family: "Montserrat-Regular", sans-serif;
   font-size: 32px;
   font-weight: 400;
-  position: absolute;
-  left: 1035px;
-  top: 56px;
+  position: relative;
   width: 197px;
   height: 55px;
   -webkit-text-stroke: 1px #000000;
@@ -50,15 +63,24 @@
 .contact {
   color: #512708;
   text-align: left;
-  font-family: "Lemon-Regular", sans-serif;
+  font-family: "Montserrat-Regular", sans-serif;
   font-size: 32px;
   font-weight: 400;
-  position: absolute;
-  left: 1223px;
-  top: 56px;
+  position: relative;
   width: 217px;
   height: 55px;
   -webkit-text-stroke: 1px #000000;
+}
+.frame-6 {
+  display: flex;
+  flex-direction: column;
+  gap: 47px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 1358px;
+  position: absolute;
+  left: 80px;
+  top: 179px;
 }
 .bmgt-407-information-systems-projects {
   color: #512708;
@@ -66,10 +88,8 @@
   font-family: "Angkor-Regular", sans-serif;
   font-size: 40px;
   font-weight: 400;
-  position: absolute;
-  left: calc(50% - 770px);
-  top: calc(50% - 348px);
-  width: 1358px;
+  position: relative;
+  align-self: stretch;
   height: 78px;
   -webkit-text-stroke: 1px #000000;
 }
@@ -79,9 +99,7 @@
   font-family: "Angkor-Regular", sans-serif;
   font-size: 32px;
   font-weight: 400;
-  position: absolute;
-  left: 80px;
-  top: 267px;
+  position: relative;
   width: 1332px;
   height: 283px;
 }
@@ -91,10 +109,8 @@
   font-family: "Angkor-Regular", sans-serif;
   font-size: 32px;
   font-weight: 400;
-  position: absolute;
-  left: 80px;
-  top: 628px;
-  width: 513px;
+  position: relative;
+  align-self: stretch;
   height: 50px;
 }
 .teaching-assistants-bharath-sreekumar-caifu-lin-sumanth-devara {
@@ -103,10 +119,8 @@
   font-family: "Angkor-Regular", sans-serif;
   font-size: 32px;
   font-weight: 400;
-  position: absolute;
-  left: 82px;
-  top: 728px;
-  width: 1314px;
+  position: relative;
+  align-self: stretch;
   height: 65px;
 }
 .semester-details-spring-2025 {
@@ -115,9 +129,7 @@
   font-family: "Angkor-Regular", sans-serif;
   font-size: 32px;
   font-weight: 400;
-  position: absolute;
-  left: 80px;
-  top: 826px;
-  width: 868px;
+  position: relative;
+  align-self: stretch;
   height: 52px;
 }

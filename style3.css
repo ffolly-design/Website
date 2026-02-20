@@ -8,18 +8,35 @@
   position: relative;
   overflow: hidden;
 }
+.frame-8 {
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  left: 70px;
+  top: 14px;
+}
 .bmgt-407 {
   color: #512708;
   text-align: left;
   font-family: "Lemon-Regular", sans-serif;
   font-size: 64px;
   font-weight: 400;
-  position: absolute;
-  left: 80px;
-  top: 24px;
-  width: 371px;
-  height: 80px;
+  position: relative;
   -webkit-text-stroke: 1px #000000;
+}
+.frame-7 {
+  display: flex;
+  flex-direction: row;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  position: absolute;
+  left: 900px;
+  top: 46px;
 }
 .menu {
   color: #512708;
@@ -27,9 +44,7 @@
   font-family: "Lemon-Regular", sans-serif;
   font-size: 32px;
   font-weight: 400;
-  position: absolute;
-  left: 856px;
-  top: 56px;
+  position: relative;
   width: 179px;
   height: 58px;
   -webkit-text-stroke: 1px #000000;
@@ -40,9 +55,7 @@
   font-family: "Lemon-Regular", sans-serif;
   font-size: 32px;
   font-weight: 400;
-  position: absolute;
-  left: 1035px;
-  top: 56px;
+  position: relative;
   width: 197px;
   height: 55px;
   -webkit-text-stroke: 1px #000000;
@@ -53,12 +66,43 @@
   font-family: "Lemon-Regular", sans-serif;
   font-size: 32px;
   font-weight: 400;
-  position: absolute;
-  left: 1223px;
-  top: 56px;
+  position: relative;
   width: 217px;
   height: 55px;
   -webkit-text-stroke: 1px #000000;
+}
+.frame-11 {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 1481px;
+  position: absolute;
+  left: 60px;
+  top: 184px;
+}
+.frame-10 {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.frame-9 {
+  display: flex;
+  flex-direction: column;
+  gap: 43px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
 }
 .contact-us {
   color: #512708;
@@ -66,10 +110,8 @@
   font-family: "Angkor-Regular", sans-serif;
   font-size: 64px;
   font-weight: 400;
-  position: absolute;
-  left: calc(50% - 640px);
-  top: calc(50% - 370px);
-  width: 444px;
+  position: relative;
+  align-self: stretch;
   height: 78px;
   -webkit-text-stroke: 1px #000000;
 }
@@ -79,10 +121,8 @@
   font-family: "Angkor-Regular", sans-serif;
   font-size: 32px;
   font-weight: 400;
-  position: absolute;
-  left: 80px;
-  top: 287px;
-  width: 1440px;
+  position: relative;
+  align-self: stretch;
   height: 79px;
 }
 .professor-contact-details-paul-t-shapiro-pshapiro-umd-edu {
@@ -91,9 +131,7 @@
   font-family: "Angkor-Regular", sans-serif;
   font-size: 32px;
   font-weight: 400;
-  position: absolute;
-  left: 79px;
-  top: 390px;
+  position: relative;
   width: 759px;
   height: 122px;
 }
@@ -103,9 +141,7 @@
   font-family: "Angkor-Regular", sans-serif;
   font-size: 32px;
   font-weight: 400;
-  position: absolute;
-  left: 79px;
-  top: 550px;
+  position: relative;
   width: 1314px;
   height: 208px;
 }
