@@ -1,0 +1,123 @@
+.about,
+.about * {
+  box-sizing: border-box;
+}
+.about {
+  background: var(--accents-yellow, #ffcc00);
+  height: 1024px;
+  position: relative;
+  overflow: hidden;
+}
+.bmgt-407 {
+  color: #512708;
+  text-align: left;
+  font-family: "Lemon-Regular", sans-serif;
+  font-size: 64px;
+  font-weight: 400;
+  position: absolute;
+  left: 80px;
+  top: 31px;
+  width: 371px;
+  height: 80px;
+  -webkit-text-stroke: 1px #000000;
+}
+.menu {
+  color: #512708;
+  text-align: left;
+  font-family: "Lemon-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 856px;
+  top: 56px;
+  width: 179px;
+  height: 58px;
+  -webkit-text-stroke: 1px #000000;
+}
+.about2 {
+  color: #512708;
+  text-align: left;
+  font-family: "Lemon-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 1035px;
+  top: 56px;
+  width: 197px;
+  height: 55px;
+  -webkit-text-stroke: 1px #000000;
+}
+.contact {
+  color: #512708;
+  text-align: left;
+  font-family: "Lemon-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 1223px;
+  top: 56px;
+  width: 217px;
+  height: 55px;
+  -webkit-text-stroke: 1px #000000;
+}
+.bmgt-407-information-systems-projects {
+  color: #512708;
+  text-align: center;
+  font-family: "Angkor-Regular", sans-serif;
+  font-size: 40px;
+  font-weight: 400;
+  position: absolute;
+  left: calc(50% - 770px);
+  top: calc(50% - 348px);
+  width: 1358px;
+  height: 78px;
+  -webkit-text-stroke: 1px #000000;
+}
+.bmgt-407-is-the-capstone-course-for-information-systems-is-majors-the-goal-of-the-course-is-to-provide-the-students-with-opportunity-to-apply-the-knowledge-and-skills-that-they-have-acquired-in-other-is-courses-through-developing-is-solutions-to-solve-real-world-business-problems {
+  color: #512708;
+  text-align: left;
+  font-family: "Angkor-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 80px;
+  top: 267px;
+  width: 1332px;
+  height: 283px;
+}
+.professor-paul-t-shapiro {
+  color: #512708;
+  text-align: left;
+  font-family: "Angkor-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 80px;
+  top: 628px;
+  width: 513px;
+  height: 50px;
+}
+.teaching-assistants-bharath-sreekumar-caifu-lin-sumanth-devara {
+  color: #512708;
+  text-align: left;
+  font-family: "Angkor-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 82px;
+  top: 728px;
+  width: 1314px;
+  height: 65px;
+}
+.semester-details-spring-2025 {
+  color: #512708;
+  text-align: left;
+  font-family: "Angkor-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 80px;
+  top: 826px;
+  width: 868px;
+  height: 52px;
+}

@@ -1,0 +1,111 @@
+.contact-page,
+.contact-page * {
+  box-sizing: border-box;
+}
+.contact-page {
+  background: var(--accents-yellow, #ffcc00);
+  height: 1024px;
+  position: relative;
+  overflow: hidden;
+}
+.bmgt-407 {
+  color: #512708;
+  text-align: left;
+  font-family: "Lemon-Regular", sans-serif;
+  font-size: 64px;
+  font-weight: 400;
+  position: absolute;
+  left: 80px;
+  top: 24px;
+  width: 371px;
+  height: 80px;
+  -webkit-text-stroke: 1px #000000;
+}
+.menu {
+  color: #512708;
+  text-align: left;
+  font-family: "Lemon-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 856px;
+  top: 56px;
+  width: 179px;
+  height: 58px;
+  -webkit-text-stroke: 1px #000000;
+}
+.about {
+  color: #512708;
+  text-align: left;
+  font-family: "Lemon-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 1035px;
+  top: 56px;
+  width: 197px;
+  height: 55px;
+  -webkit-text-stroke: 1px #000000;
+}
+.contact {
+  color: #512708;
+  text-align: left;
+  font-family: "Lemon-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 1223px;
+  top: 56px;
+  width: 217px;
+  height: 55px;
+  -webkit-text-stroke: 1px #000000;
+}
+.contact-us {
+  color: #512708;
+  text-align: left;
+  font-family: "Angkor-Regular", sans-serif;
+  font-size: 64px;
+  font-weight: 400;
+  position: absolute;
+  left: calc(50% - 640px);
+  top: calc(50% - 370px);
+  width: 444px;
+  height: 78px;
+  -webkit-text-stroke: 1px #000000;
+}
+.reach-out-to-the-course-team-for-support-or-inquiries {
+  color: #512708;
+  text-align: left;
+  font-family: "Angkor-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 80px;
+  top: 287px;
+  width: 1440px;
+  height: 79px;
+}
+.professor-contact-details-paul-t-shapiro-pshapiro-umd-edu {
+  color: #512708;
+  text-align: left;
+  font-family: "Angkor-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 79px;
+  top: 390px;
+  width: 759px;
+  height: 122px;
+}
+.ta-contact-details-bharath-sreekumar-bsreekum-umd-edu-caifu-lin-clin-0817-terpmail-umd-edu-sumanth-devara-sdevara-umd-edu {
+  color: #512708;
+  text-align: left;
+  font-family: "Angkor-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 79px;
+  top: 550px;
+  width: 1314px;
+  height: 208px;
+}

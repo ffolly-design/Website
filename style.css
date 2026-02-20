@@ -1,0 +1,112 @@
+.landing-page,
+.landing-page * {
+  box-sizing: border-box;
+}
+.landing-page {
+  background: var(--accents-yellow, #ffcc00);
+  height: 1024px;
+  position: relative;
+  overflow: hidden;
+}
+.bmgt-407 {
+  color: #512708;
+  text-align: left;
+  font-family: "Lemon-Regular", sans-serif;
+  font-size: 64px;
+  font-weight: 400;
+  position: absolute;
+  left: 80px;
+  top: 31px;
+  width: 371px;
+  height: 80px;
+  -webkit-text-stroke: 1px #000000;
+}
+.menu {
+  color: #512708;
+  text-align: left;
+  font-family: "Lemon-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 856px;
+  top: 56px;
+  width: 179px;
+  height: 58px;
+  -webkit-text-stroke: 1px #000000;
+}
+.about {
+  color: #512708;
+  text-align: left;
+  font-family: "Lemon-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 1035px;
+  top: 56px;
+  width: 197px;
+  height: 55px;
+  -webkit-text-stroke: 1px #000000;
+}
+.contact {
+  color: #512708;
+  text-align: left;
+  font-family: "Lemon-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 1223px;
+  top: 56px;
+  width: 217px;
+  height: 55px;
+  -webkit-text-stroke: 1px #000000;
+}
+.let-s-create-a-website-design {
+  color: #512708;
+  text-align: center;
+  font-family: "Angkor-Regular", sans-serif;
+  font-size: 80px;
+  font-weight: 400;
+  position: absolute;
+  left: calc(50% - 636px);
+  top: calc(50% - 260px);
+  width: 1278px;
+  height: 291px;
+  -webkit-text-stroke: 1px #000000;
+}
+.today-let-s-create-a-sample-website-design-in-figma-and-export-its-corresponding-html-and-css-code {
+  color: #512708;
+  text-align: center;
+  font-family: "Angkor-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 0px;
+  top: 573px;
+  width: 1440px;
+  height: 79px;
+}
+.rounded-rectangle {
+  background: #2f1502;
+  border-radius: 10px;
+  border-style: solid;
+  border-color: #2f1502;
+  border-width: 1px;
+  width: 180px;
+  height: 57px;
+  position: absolute;
+  left: 630px;
+  top: 796px;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+}
+.get-started {
+  color: #f3edd3;
+  text-align: center;
+  font-family: "Angkor-Regular", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  position: absolute;
+  left: 636px;
+  top: 801px;
+  width: 174px;
+  height: 52px;
+}
